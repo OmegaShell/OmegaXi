@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/omega-xi.svg" alt="OmegaXi logo" width="120" />
+</p>
+
 # RAAKH Explorer
 
 RAAKH network explorer interface prototype.
