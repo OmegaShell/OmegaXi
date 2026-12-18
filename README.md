@@ -5,7 +5,32 @@
 <!-- omega-product-overview -->
 # Ω.Ξ — OmegaXi
 
-Blockchain explorer for addresses, assets, blocks and transactions. Current source baseline: RAAKH explorer prototype; other explorer engines are evaluation candidates.
+### Multi-Blockchain Explorer
+
+OmegaXi is the blockchain exploration layer of OmegaShell, designed to provide a unified interface for browsing, searching and inspecting public blockchain data.
+
+## Capabilities & Development Goals
+
+- Address and account exploration
+- Transaction and block inspection
+- Token and digital asset exploration
+- Blockchain search and indexing
+- Network-specific data visualization
+- Unified access to multiple blockchain networks.
+
+## Ecosystem Integration
+
+OmegaXi is designed to use OmegaPi for blockchain connectivity and provide structured data to OmegaPsi and Omega AI.
+
+## Current Status
+
+Prototype development and evaluation of alternative explorer engines. Supported networks and data accuracy require independent validation.
+
+## Origin & License
+
+The initial OmegaXi interface was forked from the original [RAAKH Explorer](https://github.com/RaakhNet/explorer) prototype developed within the Raakh ecosystem. Mempool, Blockscout, Otterscan, OpenScan, 3xpl and TronScan are separate evaluation references, not integrated features.
+
+[OmegaShell ecosystem](https://github.com/OmegaShell)
 
 ---
 <!-- end omega-product-overview -->
