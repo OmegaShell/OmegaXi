@@ -3,9 +3,8 @@
 </p>
 
 <!-- omega-product-overview -->
-# Ω.Ξ — OmegaXi
-
-### Multi-Blockchain Explorer
+<h1 align="center">Ω.Ξ — OmegaXi</h1>
+<p align="center"><strong>Multi-Blockchain Explorer</strong></p>
 
 OmegaXi is the blockchain exploration layer of OmegaShell, designed to provide a unified interface for browsing, searching and inspecting public blockchain data.
 
@@ -32,8 +31,13 @@ The initial OmegaXi interface was forked from the original [RAAKH Explorer](http
 
 [OmegaShell ecosystem](https://github.com/OmegaShell)
 
----
+
 <!-- end omega-product-overview -->
+
+## Upstream reference
+
+<details>
+<summary>Original RAAKH Explorer documentation (expand)</summary>
 
 # RAAKH Explorer
 
@@ -44,3 +48,5 @@ Independent explorer interface; verify network endpoint and indexed data before 
 Published interface: https://soheil.info/explorer/
 
 Repository: https://github.com/RaakhNet/explorer
+
+</details>
