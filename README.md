@@ -8,27 +8,23 @@
 
 OmegaXi is the blockchain exploration layer of OmegaShell, designed to provide a unified interface for browsing, searching and inspecting public blockchain data.
 
-<!-- omega-readiness-v1 -->
+<!-- omega-maturity-v2 -->
 
 ## Development at a glance
 
-**Prototype and source evaluation** · ■■■□□ **3/5** · updated 2026-12-21
+<img src="https://raw.githubusercontent.com/OmegaShell/.github/main/profile/assets/maturity-3.svg" width="156" alt="Application — 3/6"/> **Application · 3/6** — Explorer prototype
 
-RAAKH interface baseline; explorer engines collected as separate references. Xi portal exists on server; integration and network accuracy are unverified.
+RAAKH interface baseline and running Xi portal; engine selection, Hamed’s source and verified explorer API remain open.
 
 **Source strategy:** Initial foundation: [RAAKH Explorer](https://github.com/RaakhNet/explorer). Additional restricted research references are tracked privately. [OmegaXi-3xpl](https://github.com/OmegaShell/OmegaXi-3xpl) · [OmegaXi-Mempool](https://github.com/OmegaShell/OmegaXi-Mempool) · [OmegaXi-Otterscan](https://github.com/OmegaShell/OmegaXi-Otterscan) · [OmegaXi-OpenScan](https://github.com/OmegaShell/OmegaXi-OpenScan) · [OmegaXi-TronScan](https://github.com/OmegaShell/OmegaXi-TronScan) · [OmegaXi-TronScan-Node](https://github.com/OmegaShell/OmegaXi-TronScan-Node) · [OmegaXi-TronScan-APIClient](https://github.com/OmegaShell/OmegaXi-TronScan-APIClient)
 
-**Next release gate:** Compare engines and inspect Hamed’s source when access is provided; select or develop a coherent implementation.
+**Next step:** Compare engines and inspect Hamed’s source when access is provided; select or develop a coherent implementation.
 
-<details><summary>How to read readiness</summary>
+**Commercial launch:** separate product-owner acceptance; not certified by this review.
 
-Readiness gates: 1. scope defined · 2. source baseline recorded · 3. runnable prototype demonstrated · 4. connected R&D acceptance · 5. launch acceptance. The bar counts evidenced sequential gates, not percentage of work or a delivery forecast.
+[Six-stage maturity model](https://github.com/OmegaShell#six-stage-product-maturity) · Updated 2026-12-21
 
-R&D publication on rpcnode.ir is independent of commercial deployment approval.
-
-</details>
-
-<!-- end omega-readiness-v1 -->
+<!-- end omega-maturity-v2 -->
 
 ## Capabilities & Development Goals
 
