@@ -1,0 +1,13 @@
+{
+  "module": "OmegaXi",
+  "deployed_release": "omega-2026.12.29-r1",
+  "gateway_commit": "40cb36988748597c6a56a6f41dc75293a0ae3f5f",
+  "xi_commit": "17cab2bdd372a47ff85e16f4b1269292e87f1c3b",
+  "psi_rpc_graph_commit": "a65e0a94a18b9bae8c826d615ecaafcc6589363e",
+  "pi_native_fees_commit": "ed3f63354f338c0e2551a59e6b2609963cd64af7",
+  "files": {
+    "ops/market-snapshot/fetch.py": "e93b2d3900a68ac492ad32b39c68ad0c14ce14e19fb29daa20783b520a8ef9db",
+    "release/rpcnode-ir/README.md": "0ec3940d7792cfefaf9eaa1c7630f9e836d7fa4348a0282b5cb783e255f4e7b4"
+  },
+  "notes": "Canonical engine source in OmegaXi-OpenScan immutable tag; only market snapshot helper and reference here."
+}
