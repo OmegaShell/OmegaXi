@@ -12,17 +12,17 @@ OmegaXi is the blockchain exploration layer of OmegaShell, designed to provide a
 
 ## Development at a glance
 
-<img src="https://raw.githubusercontent.com/OmegaShell/.github/main/profile/assets/maturity-3.svg" width="156" alt="Application — 3/6"/> **Application · 3/6** — Explorer prototype
+<img src="https://raw.githubusercontent.com/OmegaShell/.github/main/profile/assets/maturity-6.svg" width="156" alt="MCP — 6/6"/> **MCP · 6/6** — Explorer views callable over MCP
 
-RAAKH interface baseline and running Xi portal; engine selection, Hamed’s source and verified explorer API remain open.
+Verified Chain Master 1.4.0 returns actual OmegaXi transaction views and explorer links. Deployed OpenScan candidate includes multi-network views, Bitcoin UTXO traversal, documented attribution filters and TRON row-level alerts. Latest UI visual acceptance is pending; not full TronScan parity.
 
-**Source strategy:** Initial foundation: [RAAKH Explorer](https://github.com/RaakhNet/explorer). Additional restricted research references are tracked privately. [OmegaXi-3xpl](https://github.com/OmegaShell/OmegaXi-3xpl) · [OmegaXi-Mempool](https://github.com/OmegaShell/OmegaXi-Mempool) · [OmegaXi-Otterscan](https://github.com/OmegaShell/OmegaXi-Otterscan) · [OmegaXi-OpenScan](https://github.com/OmegaShell/OmegaXi-OpenScan) · [OmegaXi-TronScan](https://github.com/OmegaShell/OmegaXi-TronScan) · [OmegaXi-TronScan-Node](https://github.com/OmegaShell/OmegaXi-TronScan-Node) · [OmegaXi-TronScan-APIClient](https://github.com/OmegaShell/OmegaXi-TronScan-APIClient)
+**Source strategy:** [OpenScan candidate](https://github.com/OmegaShell/OmegaXi-OpenScan/tree/a8f7501b240b4b1acf996454cf02ebb538c7f808) (MIT); [pinned release manifest](release/current.json). No duplicate engine checkout.
 
-**Next step:** Compare engines and inspect Hamed’s source when access is provided; select or develop a coherent implementation.
+**Next step:** Verify mobile/desktop acceptance and compare actual chain coverage, graph and alert functionality.
 
 **Commercial launch:** separate product-owner acceptance; not certified by this review.
 
-[Six-stage maturity model](https://github.com/OmegaShell#six-stage-product-maturity) · Updated 2026-12-21
+[Six-stage maturity model](https://github.com/OmegaShell#six-stage-product-maturity) · Updated 2026-12-29
 
 <!-- end omega-maturity-v2 -->
 
