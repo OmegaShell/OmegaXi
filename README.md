@@ -14,7 +14,11 @@ OmegaXi is the blockchain exploration layer of OmegaShell, designed to provide a
 
 <img src="https://raw.githubusercontent.com/OmegaShell/.github/main/profile/assets/maturity-6.svg" width="156" alt="MCP — 6/6"/> **MCP · 6/6** — Explorer views callable over MCP
 
-Verified Chain Master 1.4.0 returns actual OmegaXi transaction views and explorer links. Deployed OpenScan candidate includes multi-network views, Bitcoin UTXO traversal, documented attribution filters and TRON row-level alerts. Latest UI visual acceptance is pending; not full TronScan parity.
+Verified Omega (Chain Commander) returns actual OmegaXi transaction views and explorer links. Deployed OpenScan candidate includes multi-network views, Bitcoin UTXO traversal, documented attribution filters and TRON row-level alerts. Latest UI visual acceptance is pending; not full TronScan parity.
+
+The Omega private plugin 1.7.1 was exercised on 2026-12-29. Native MCP Block Explorer, Address Profile and Market Overview rendered inside ChatGPT; block page filter, address data and live BTC→ETH refresh were verified. Market name-to-symbol fallback was corrected in the Skill, not the underlying API. The explorer engine is unchanged. ChatGPT host/client availability and mobile acceptance are distinct from the live server resource check.
+
+[Connection guide](https://rpcnode.ir/mcp/) · API and UI coverage are network-specific.
 
 **Source strategy:** [OpenScan candidate](https://github.com/OmegaShell/OmegaXi-OpenScan/tree/a8f7501b240b4b1acf996454cf02ebb538c7f808) (MIT); [pinned release manifest](release/current.json). No duplicate engine checkout.
 
